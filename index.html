@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE.24</title>
+      <!-- <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' ry='20' fill='black'/%3E%3Ctext x='50' y='60' font-size='50' text-anchor='middle' fill='white'%3ERR%3C/text%3E%3C/svg%3E"> -->
+
+    <link rel="icon" type="RR" href="RESPAWN.img/RR LOGO.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+   <!-- navbar -->
+    <div class="navbar">
+        <div class="left">
+             <div class="toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <div class="logo">
+              <img src="RESPAWN.img/RR LOGO.png" alt="RESPAWN.HUB">
+              <span class="brand-name">RESPAWN.HUB</span>
+            </div>
+
+        </div>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+            <a href="signup.html">Sign Up</a>
+        </div>
+
+        <div class="rightt">
+            <div class="search-container">
+                <input type="text" id="search" placeholder="Search products..." />
+                <i class="fas fa-search"></i>
+                <div id="results"></div>
+            </div>
+            
+             <div class="wishlist-wrapper">
+                 <a href="wishlist.html">
+                   <i class="ri-heart-line"></i>
+                 </a>
+                 <span id="wishlist-count">0</span>
+               </div>
+
+            <!-- <a href="wishlist.html"><i class="ri-heart-line"></i></a> -->
+            
+            <div class="cart-wrapper">
+               <a href="error.html"><i class="ri-shopping-cart-2-line"></i></a>
+               <span id="cart-count">0</span>
+
+            </div>
+
+
+            <div id="userSection">
+                <a href="login.html"><i class="ri-user-line"></i></a>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!--MOBILE SEARCH NAVBAR KE JUST NEECHE-->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+        <a href="signup.html">Sign Up</a>
+    </div>
+
+    <div class="mobile-search">
+        <div class="search-container">
+            <input type="text" id="searchh" placeholder="Search products..." />
+            <i class="fas fa-search"></i>
+            <div id="resultss"></div>
+        </div>
+    </div>
+
+    <div class="cursor"></div>
+    <div class="main">
+        <div class="page1">
+            <h1>Victory</h1>
+            <h1>Feels Different</h1>
+            <div class="video-cantainer">
+                <div class="play">PLAY</div>
+                <video autoplay loop muted
+                    src="RESPAWN.img/7550486-hd_1920_1080_30fps (1).mp4"
+                    type="video/mp4"></video>
+            </div>
+
+        </div>
+        <div class="page2">
+            <div id="elam1" class="elam">
+                <img data-scroll data-scroll-speed="1"
+                    src="RESPAWN.img/Gemini_Generated_Image_dhnf82dhnf82dhnf.png"
+                    alt="">
+                <div data-scroll data-scroll-speed="-1" class="dets">
+                    <h1></h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae rerum magnam iusto deleniti id enim a et sit odio animi, facilis voluptatibus libero voluptatem, ipsa neque rem! Voluptatum, ea autem!</p>
+                </div>
+            </div>
+
+            <div id="elam2" class="elam">
+                <img data-scroll data-scroll-speed="1" src="RESPAWN.img/Gemini_Generated_Image_8zknbl8zknbl8zkn.png" alt="">
+                <div data-scroll data-scroll-speed="-1" class="dets">
+                    <h1></h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius quae, temporibus earum alias asperiores magnam tenetur quidem ducimus veritatis, accusantium atque qui doloribus odio consectetur deserunt nesciunt perferendis exercitationem dignissimos?</p>
+                </div>
+            </div>
+
+            <div id="elam3" class="elam">
+                <img data-scroll data-scroll-speed="1"
+                    src="RESPAWN.img/Gemini_Generated_Image_i1jjy8i1jjy8i1jj.png" alt="">
+                <div data-scroll data-scroll-speed="-1" class="dets">
+                    <h1></h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, quasi molestias aperiam laboriosam minus nisi beatae, corrupti cumque deserunt quia, officia repudiandae corporis ad possimus adipisci inventore deleniti consectetur quaerat!  </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- time -->
+
+        <section class="flash-sale">
+            <div class="left">
+                <div class="tag">
+                    <span class="dot"></span>
+                    <span class="today">Today's</span>
+                </div>
+                <h1>Flash Sales</h1>
+            </div>
+
+            <div class="countdown">
+                <div class="time-box">
+                    <p>Days</p>
+                    <h2 id="days">00</h2>
+                </div>
+                <span class="colon">:</span>
+
+                <div class="time-box">
+                    <p>Hours</p>
+                    <h2 id="hours">00</h2>
+                </div>
+                <span class="colon">:</span>
+
+                <div class="time-box">
+                    <p>Minutes</p>
+                    <h2 id="minutes">00</h2>
+                </div>
+                <span class="colon">:</span>
+
+                <div class="time-box">
+                    <p>Seconds</p>
+                    <h2 id="seconds">00</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- slider product -->
+        <div class="slider-container">
+            <button class="prev">&#10094;</button>
+
+            <div class="slider">
+                <div class="product-card">
+                    <a href="keyboard.html">
+                        <img src="https://5.imimg.com/data5/SELLER/Default/2021/11/JF/IT/OB/22794873/gaming-keyboards.jpg"
+                            alt="">
+                    </a>
+                    <h3>Wireless Gaming Keyboard and Mouse,Rainbow Backlit Rechargeable Keyboard Mouse with 3800mAh Battery Metal Panel,Removable Hand Rest Mechanical</h3>
+                    <p>Up to 50% Off <span class="old">5,399</span><span class="new">₹2,499</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/71CmCGlm2pL._SX679_.jpg" alt="">
+                    </a>
+                    <h3>ARKANE Gaming Desk 110 cm for PC Setup | Computer Table for Home Office | Carbon Fiber Finish Study Workstation with Cup Holder, Headphone Hook & Cable Management | Black</h3>
+                    <p>Up to -56% Off <span class="old">16,999</span><span class="new">₹7,499</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/61MnFbUEs9L._SX679_.jpg" alt="">
+                    </a>
+                    <h3>GTPLAYER #1USA Multi-Functional Ergonomic Gaming & Computer Chair – Massage Cushion, Premium PU Leather, Adjustable Neck & Lumbar Pillow</h3>
+                    <p>Up to -59% Off <span class="old">26,999</span><span class="new">₹10,999</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/51b30XjHGbL._SX679_.jpg" alt="">
+                    </a>
+                    <h3> basics Monitor Stand, Height Adjustable Arm Mount- Steel</h3>
+                    <p>Up to -66% Off <span class="old">4,999</span><span class="new">₹1,699</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/51p7twx9JjL._SX679_.jpg" alt="">
+                    </a>
+                    <h3>Nitho Drive Pro ONE V24 Gaming Racing Wheel and Pedals, 270 Degree Steering Wheel for PC, PS4, Xbox One, Xbox Series X|S, Switch, Driving Car</h3>
+                    <p>Up to -29% Off <span class="old">10,599</span><span class="new">₹7,549</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/51kax+6QNbL._SX679_.jpg" alt="">
+                    </a>
+                    <h3>UNCTRL RAGE Type-C Gaming Controller for Mobile, Android, iPhone(USB-C), PC, Ultra Low Latency, Hall Effect Joysticks/Triggers, Key Mapping</h3>
+                    <p>Up to -54% Off <span class="old">8,765</span><span class="new">₹3,999</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/71Yopyki0VL._SX679_.jpg" alt="">
+                    </a>
+                    <h3>One94Store 5 Meter Smart RGB Neon LED Strip Lights with App & Remote | Music Sync Rope Light for Room, Gaming, Party, Diwali & Home Decoration</h3>
+                    <p>Up to -53% Off <span class="old">1,499</span><span class="new">₹699</span> </p>
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/51keJcobG7L._SX679_.jpg" alt="">
+                    </a>
+                    <h3>NHCDFA Headphone Stand, Headphones Stand Desk Dual-Hook Hanger Universal Adjustable Underdesk Organizer Hook for Desk Office</h3>
+                    <p>Up to -5% Off <span class="old">399</span><span class="new">₹379</span> </p>          
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/71RbrXznQbL._SX679_.jpg" alt="">
+                    </a>
+                    <h3>Elgato Stream Deck + White - Studio Controller with LCD Keys, Dials, and Touch Strip for Post Production in Adobe Premiere Pro, Photoshop, DaVinci Resolve, Final Cut Pro - Workflow Automation</h3>
+                    <p>Up to -36% Off <span class="old">34,750</span><span class="new">₹22,215</span> </p>       
+                </div>
+
+                <div class="product-card">
+                    <a href="error.html">
+                        <img src="https://m.media-amazon.com/images/I/815DcFJ76VL._SX679_.jpg" alt="">
+                    </a>
+                    <h3>Boat Stone 1200 Pro, 60W Boat Signature Sound, 76.2mm Drivers, TWS,7.5H Battery, Built-in Mic, Carry Strap,IPX6, Bluetooth Speaker, Wireless Speaker, Portable Speaker (Ice Grey)</h3>
+                    <p>Up to -67% Off <span class="old">14,999</span><span class="new">₹4,999</span> </p>              
+                </div>
+
+            </div>
+
+            <button class="next">&#10095;</button>
+        </div>
+
+
+        <div class="view">
+            <button>View All Products</button>
+        </div>
+
+
+    <!-- information poster -->
+        <div class="page3">
+            <div class="child" id="child">
+                <img src="RESPAWN.img/Gemini_Generated_Image_dhnf82dhnf82dhnf.png"
+                    alt="404">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo veritatis quibusdam, facere architecto
+                    earum fugiat magnam doloremque ipsum asperiores itaque veniam nam voluptates labore ullam saepe
+                    nulla porro adipisci eaque.</p>
+            </div>
+            <div class="child" id="child">
+                <img src="RESPAWN.img/Gemini_Generated_Image_8zknbl8zknbl8zkn.png" alt="404">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptas fuga illum perspiciatis in
+                    voluptates quisquam molestias, facilis tempora aspernatur minus ea porro impedit exercitationem ut
+                    sit quae, ad, harum consectetur!</p>
+            </div>
+            <div class="child" id="child">
+                <img src="RESPAWN.img/Gemini_Generated_Image_caj1j1caj1j1caj1.png"
+                    alt="404">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure cum ea ducimus neque quo laudantium
+                    unde dicta blanditiis nostrum, eveniet mollitia, enim, cupiditate repudiandae. Nemo dolores eos quo
+                    iste unde?</p>
+            </div>
+            <div class="child" id="child">
+                <img src="RESPAWN.img/Gemini_Generated_Image_i1jjy8i1jjy8i1jj.png"
+                    alt="404">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores rerum quibusdam dolores, totam
+                    earum culpa facilis nobis eos reprehenderit perferendis deserunt. Possimus quibusdam cupiditate non
+                    eum, inventore dolores nobis omnis!</p>
+            </div>
+        </div>
+
+
+ <!-- title  -->
+        <section class="flash-sale">
+            <div class="left">
+                <div class="tag">
+                    <span class="dot"></span>
+                    <span class="today">this month</span>
+                </div>
+                <h1>Best selling products</h1>
+            </div>
+
+            <button>View All</button>
+
+        </section>
+
+ <!-- <div class="page4"> -->
+        <section class="product-section">
+            <!-- <h2>Trending Products</h2> -->
+
+            <div class="product-container">
+
+
+                <div class="product-bag">
+                    <div class="product-img">
+                        <img src="https://5.imimg.com/data5/SELLER/Default/2021/11/JF/IT/OB/22794873/gaming-keyboards.jpg"
+                            alt="Product">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Smart keyboard </h3>
+                        <p class="price">₹1,499</p>
+                        <ul>
+                            <li>Heart Rate</li>
+                            <li>Waterproof</li>
+                        </ul>
+                    </div>
+
+                    <button class="add-btn" onclick="addToCart('keyboard', 1400)">Add to Cart</button>
+                </div>
+
+                <div class="product-bag">
+                    <div class="product-img">
+                        <img src="https://m.media-amazon.com/images/I/81+DaZP4aSL._SX679_.jpg" alt="Product">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>ASUS TUF A16</h3>
+                        <p class="price">₹89,990</p>
+                        <ul>
+                            <li>Comfortable</li>
+                            <li>Lightweight</li>
+                        </ul>
+                    </div>
+
+                    <button class="add-btn" onclick="addToCart('ASUS TUF A16', 89999)">Add to Cart</button>
+                </div>
+
+                <div class="product-bag">
+                    <div class="product-img">
+                        <img src="https://m.media-amazon.com/images/I/71kUn311DqL._SX679_.jpg" alt="Product">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>ASUS ROG Strix SCAR </h3>
+                        <p class="price">₹4,99,990</p>
+                        <ul>
+                            <li>Comfortable</li>
+                            <li>Lightweight</li>
+                        </ul>
+                    </div>
+
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+
+                <div class="product-bag">
+                    <div class="product-img">
+                        <img src="https://m.media-amazon.com/images/I/71zu1br+iKL._SX679_.jpg" alt="Product">
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Razer Blackshark V2 Pro...</h3>
+                        <p class="price">₹19,010</p>
+                        <ul>
+                            <li>Comfortable</li>
+                            <li>Lightweight</li>
+                        </ul>
+                    </div>
+
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+
+
+            </div>
+        </section>
+
+    <!-- main poster -->
+        <div class="binner">
+            <img src="https://m.media-amazon.com/images/I/710NOoUlaYL._SX679_.jpg"
+                alt="4949">
+        </div>
+
+ <!-- title -->
+        <section class="flash-sale">
+            <div class="left">
+                <div class="tag">
+                    <span class="dot"></span>
+                    <span class="today">Our Products</span>
+                </div>
+                <h1>Explore Our products</h1>
+            </div>
+        </section>
+
+  <!-- all products view -->
+        <section class="products">
+            <!-- Card 1 -->
+            <div class="cards" data-id="1">
+                <div class="img-box">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2021/11/JF/IT/OB/22794873/gaming-keyboards.jpg"
+                        alt="">
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+
+                    </div>
+                </div>
+                <a href="keyboard.html">
+                <h3>Wireless Gaming Keyboard and Mouse,Rainbow Backlit Rechargeable Keyboard Mouse with 3800mAh Battery Metal Panel,Removable Hand Rest Mechanical Feel Keyboard...</h3>
+                </a>
+                <div class="price-rating">
+                    <span class="price">$100</span>
+                    <span class="stars">★★★★☆</span>
+                    <span class="count">(35)</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="cards" data-id="2">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/711OTIzLOGL._SX679_.jpg"
+                        alt="">
+                    <!-- <button class="carts">Add To Cart</button> -->
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+                    </div>
+                </div>
+                <a href="headphone.html">
+                <h3>PowerA Wired Gaming Stereo Headset for Xbox Series X|S and Windows 10/11, Detachable Boom Mic, Fortnite Drift, Officially Licensed (Virtual Bonus Item Included...</h3>
+                </a>
+                <div class="price-rating">
+                    <span class="price">$360</span>
+                    <span class="stars">★★★★★</span>
+                    <span class="count">(95)</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="cards" data-id="3">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/51qUiQxtQqL._SX679_.jpg"
+                        alt="">
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+                    </div>
+                </div>
+                <a href="gampad.html">
+                <h3>Cosmic Byte Nexus Wireless Controller for PC | Dual Vibration, Sensitive Triggers, Fast Response | Powered by 2 AAA Batteries Not Included...</h3>
+                </a>
+                <div class="price-rating">
+                    <span class="price">$700</span>
+                    <span class="stars">★★★★★</span>
+                    <span class="count">(325)</span>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="cards" data-id="4">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/61mpMH5TzkL._SX679_.jpg"
+                        alt="">
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+                    </div>
+                </div>
+                <a href="Mouse.html">
+                <h3>Logitech G502 Hero High Performance Wired USB Gaming Mouse, Hero 25K Sensor, 25,600 DPI, RGB, Adjustable Weights,11...</h3>
+                </a>
+                <div class="price-rating">
+                    <span class="price">$500</span>
+                    <span class="stars">★★★★☆</span>
+                    <span class="count">(145)</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="products">
+            <!-- Card 1 -->
+            <div class="cards" data-id="5">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/6164TY9DCtL._SX679_.jpg"
+                        alt="">
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+                    </div>
+                </div>
+                <h3>Slovic Cricket Bat [90 x 10.5 CM] | Full Size Tennis Bat for Cricket | Cricket Bat-Ball for All (Above 14 Years) | Plastic Bat for Indoor Tournament | Lightweight Fiber Bats for Cricket kit...</h3>
+                <div class="price-rating">
+                    <span class="price">$100</span>
+                    <span class="stars">★★★★☆</span>
+                    <span class="count">(35)</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="cards" data-id="6">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/71PviJX7+yL._SX679_.jpg"
+                        alt="">
+                    <!-- <button class="carts">Add To Cart</button> -->
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+                    </div>
+                </div>
+                <h3>Nivia Spotvolley Volleyball, Match Ball, 12 Panels, Genuine Leather Pasted, Butyl Threadwounded Bladder, As Per VFI Standard, to Play on All Indoor & Outdoor Surfaces (Size - 4, Yellow/Blue)...</h3>
+                <div class="price-rating">
+                    <span class="price">$360</span>
+                    <span class="stars">★★★★★</span>
+                    <span class="count">(95)</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="cards" data-id="7">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/712HuFGRcXL._AC_CR0%2C0%2C0%2C0_SX615_SY462_.jpg"
+                        alt="">
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+                    </div>
+                </div>
+                <h3>Konex Lightweight Aluminium Badminton Racquet for Beginners & Intermediates | Durable Frame with Full Cover Bag - Black...</h3>
+                <div class="price-rating">
+                    <span class="price">$700</span>
+                    <span class="stars">★★★★★</span>
+                    <span class="count">(325)</span>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="cards" data-id="8">
+                <div class="img-box">
+                    <img src="https://m.media-amazon.com/images/I/61AmdjHR-8L._SX679_.jpg"
+                        alt="">
+                    <div class="i-con">
+                        <span class="wishlist">♡</span>
+
+                    </div>
+                </div>
+                <h3>Jaspo Revive (World Cup Edition) Premium Plastic Stumps Set For All Ages- Ideal For Boys, Girls, And Adults- Durable And Fun Cricket Stump Set - Light White...</h3>
+                <div class="price-rating">
+                    <span class="price">$500</span>
+                    <span class="stars">★★★★☆</span>
+                    <span class="count">(145)</span>
+                </div>
+            </div>
+
+        </section>
+
+
+<!-- button -->
+        <div class="view">
+            <button>View All Products</button>
+        </div>
+
+ <!-- title -->
+        <section class="flash-sale">
+            <div class="left">
+                <div class="tag">
+                    <span class="dot"></span>
+                    <span class="today">Featured</span>
+                </div>
+                <h1>New Arrial</h1>
+            </div>
+        </section>
+
+
+        <section class="collection">
+
+            <!-- Left Big Card -->
+            <div class="card big">
+                <img src="https://m.media-amazon.com/images/I/61sJQV9T1GL._SX679_.jpg"
+                    alt="PlayStation">
+                <div class="overlay">
+                    <h2>PlayStation 5</h2>
+                    <p>Black and White version of the PS5 coming out on sale.</p>
+                    <a href="error.html">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="right">
+
+                <!-- Top Card -->
+                <div class="card wide">
+                    <img src="https://m.media-amazon.com/images/I/71lksrrLpJL._SX679_.jpg"
+                        alt="Headphone">
+                    <div class="overlay">
+                        <h2>Headphone’s Collections</h2>
+                        <p>Featured Headphone collections that give you another vibe.</p>
+                        <a href="error.html">Shop Now</a>
+                    </div>
+                </div>
+
+                <!-- Bottom Cards -->
+                <div class="bottom">
+
+                    <div class="card small">
+                        <img src="https://m.media-amazon.com/images/I/61wdvpbe5vL._SX679_.jpg"
+                            alt="Speakers">
+                        <div class="overlay">
+                            <h3>Speakers</h3>
+                            <p>Amazon wireless speakers</p>
+                            <a href="error.html">Shop Now</a>
+                        </div>
+                    </div>
+
+                    <div class="card small">
+                        <img src="https://rukminim2.flixcart.com/image/1422/1422/xif0q/gaming-chair/b/r/0/assassin-ergonomic-luxe-hybrid-leatherette-4d-armrest-2d-lumbar-original-imahg889hyvp56q5.jpeg?q=90"
+                            alt="Perfume">
+                        <div class="overlay">
+                            <h3>Chair</h3>
+                            <p>GREEN SOUL Assassin Ergonomic</p>
+                            <a href="error.html">Shop Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+ <!-- coustumar service information -->
+        <section class="services">
+            <div class="services-container">
+
+                <div class="service">
+                    <div class="icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>FREE AND FAST DELIVERY</h3>
+                    <p>Free delivery for all orders over $140</p>
+                </div>
+
+                <div class="service">
+                    <div class="icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>24/7 CUSTOMER SERVICE</h3>
+                    <p>Friendly 24/7 customer support</p>
+                </div>
+
+                <div class="service">
+                    <div class="icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>MONEY BACK GUARANTEE</h3>
+                    <p>We return money within 30 days</p>
+                </div>
+
+            </div>
+        </section>
+        <!-- <div id="cart"></div> -->
+
+ <!-- this a footer page -->
+        <div id="footer"></div>
+
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

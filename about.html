@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' ry='20' fill='black'/%3E%3Ctext x='50' y='60' font-size='50' text-anchor='middle' fill='white'%3ERR%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+           <a href="index.html">Home /</a>
+           <a href="about.html"> About</a>
+        </div>
+
+        <!-- Top Section -->
+        <div class="about">
+            <div class="about-text">
+
+                <h1>Our Story</h1>
+                <p>
+                    Launched in 2015, this marketplace offers seamless shopping
+                    nationwide with curated products and fast delivery.
+                </p>
+                <p>
+                    Exclusive content, strong logistics, and a growing community
+                    make us a trusted platform for millions of users.
+                </p>
+            </div>
+
+            <div class="about-image">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/055/166/950/small/big-shopping-concept-overjoyed-arab-family-of-three-jumping-with-lots-of-shopper-bags-over-yellow-studio-background-middle-eastern-parents-and-little-daughter-enjoying-seasonal-sales-full-length-photo.jpg"
+                    alt="Shopping Image">
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="stats">
+
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-store"></i>
+                </div>
+                <h2>10.5k</h2>
+                <p>Sellers active</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-dollar-sign"></i>
+                </div>
+                <h2>33k</h2>
+                <p>Monthly Sales</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h2>45.5k</h2>
+                <p>Customers active</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <h2>25k</h2>
+                <p>Products listed</p>
+            </div>
+
+        </div>
+
+        <!-- Team Section -->
+        <div class="team">
+            <div class="member">
+                <img src="https://upload.wikimedia.org/wikipedia/en/3/30/Jon_Snow_Season_8.png" alt="">
+                <h3>Jon snow</h3>
+                <p>Founder & Chairman</p>
+            </div>
+
+            <div class="member">
+                <img src="https://upload.wikimedia.org/wikipedia/en/5/5e/Ramsay_Bolton-_-Iwan_Rheon.jpg" alt="">
+                <h3>Ramsay bolton</h3>
+                <p>Managing Director</p>
+            </div>
+
+            <div class="member">
+                <img src="https://i.pinimg.com/736x/b2/cf/a4/b2cfa43880dd9e725023e23ea94de605.jpg" alt="">
+                <h3>Joffrey baratheon</h3>
+                <p>Product Designer</p>
+            </div>
+        </div>
+
+    </div>
+    <div id="footer1"></div>
+    <div id="footer"></div>
+    
+
+
+    
+     <script>
+         fetch("footer1.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer1").innerHTML = data;
+  });
+
+    fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer").innerHTML = data;
+  });
+  </script>
+
+</body>
+
+</html>

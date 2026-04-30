@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    /* SECTION */
+    .services {
+      background: #f1f1f1;
+      padding: 50px 20px;
+    }
+
+    .services-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+      gap: 20px;
+    }
+
+    /* CARD */
+    .service {
+      flex: 1;
+    }
+
+    /* ICON STYLE */
+    .icon {
+      width: 70px;
+      height: 70px;
+      background: #000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: auto;
+      position: relative;
+    }
+
+    .icon::before {
+      content: "";
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #ddd;
+      z-index: -1;
+    }
+
+    .icon i {
+      color: white;
+      font-size: 24px;
+    }
+
+    /* TEXT */
+    .service h3 {
+      margin-top: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .service p {
+      font-size: 12px;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .services-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="services">
+    <div class="services-container">
+
+      <div class="service">
+        <div class="icon">
+          <i class="fas fa-truck"></i>
+        </div>
+        <h3>FREE AND FAST DELIVERY</h3>
+        <p>Free delivery for all orders over $140</p>
+      </div>
+
+      <div class="service">
+        <div class="icon">
+          <i class="fas fa-headphones"></i>
+        </div>
+        <h3>24/7 CUSTOMER SERVICE</h3>
+        <p>Friendly 24/7 customer support</p>
+      </div>
+
+      <div class="service">
+        <div class="icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3>MONEY BACK GUARANTEE</h3>
+        <p>We return money within 30 days</p>
+      </div>
+
+    </div>
+  </section>
+
+
+ 
+
+
+</body>
+
+</html>

@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VersionTECH. G2000 Gaming Headset for PS5 PS4 Xbox One Controller</title>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' ry='20' fill='black'/%3E%3Ctext x='50' y='60' font-size='50' text-anchor='middle' fill='white'%3ERR%3C/text%3E%3C/svg%3E">
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            /* padding: 30px; */
+            color: #333;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            /* background: #fff; */
+            padding: 20px;
+        }
+
+        /* Layout */
+        .product {
+            display: flex;
+            gap: 40px;
+        }
+
+        /* LEFT SIDE */
+        .gallery {
+            display: flex;
+            gap: 15px;
+        }
+
+        .thumbnails {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .thumbnails img {
+            width: 70px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+        }
+
+        .main-image img {
+            width: 530px;
+        }
+
+        /* RIGHT SIDE */
+        .details h2 {
+            margin-bottom: 10px;
+        }
+         .details h2:hover {
+          text-decoration: underline;
+          color: rgba(0, 0, 0, 0.523);
+        }
+
+        .price {
+            font-size: 24px;
+            margin: 10px 0;
+        }
+
+        .size {
+            margin: 10px 0;
+        }
+
+        .size p {
+            margin: 10px 0;
+        }
+
+        .rating {
+            color: orange;
+        }
+
+        .size span {
+            border: 1px solid #ccc;
+            padding: 5px 10px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+
+        .size span.active {
+            background: red;
+            color: white;
+        }
+
+        .quantity {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+        }
+
+        .quantity button {
+            margin: 0 5px;
+            font-size: 20px;
+            font-weight: 900;
+            padding: 0px 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .quantity button:hover {
+            color: white;
+            background: rgba(255, 0, 0, 0.742);
+            border: none;
+        }
+
+        .quantity input {
+            height: 30px;
+            width: 60px;
+            text-align: center;
+        }
+
+        /* BUTTON */
+        .buy-btn {
+            background: red;
+            color: white;
+            border: none;
+            padding: 10px 40px;
+            border-radius: 5px;
+            cursor: no-drop;
+        }
+
+        /* .buy-btn:hover {
+            background: rebeccapurple;
+        } */
+
+        /* DELIVERY */
+        .delivery {
+            margin-top: 20px;
+        }
+
+        .delivery div {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        /* RELATED */
+        .related {
+            margin-top: 40px;
+        }
+        
+        .title{
+            margin: 10px 0;
+
+        }
+
+        .grid {
+            margin-bottom: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .card {
+            cursor: pointer;
+            background: #fff;
+            padding: 10px;
+            border: 1px solid #eee;
+            width: 265px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: contain;
+        }
+
+        .card button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 8px;
+            background: black;
+            color: white;
+            border: none;
+        }
+
+        .card p {
+            margin: 0 0 5px 0;
+            color: #08c808;
+        }
+
+        .card h3 {
+            margin: 5px 0;
+            font-size: 10px;
+            color: #2b2b2bcb;
+        }
+
+        .old {
+            margin: 0 5px;
+            color: rgb(216, 4, 4);
+            text-decoration: line-through;
+            text-decoration-color: rgb(100, 23, 23);
+            text-decoration-thickness: 2px;
+        }
+
+        .new {
+            color: #000000;
+        }
+
+        .binner {
+            width: 100%;
+            margin: auto;
+            margin: 10px 0 50px 0;
+        }
+
+        .binner img {
+            width: 100%;
+            margin: 0 0 20px 0;
+        }
+
+        .binner h3 {
+            margin: 20px 0;
+
+        }
+
+        .binner p {
+            color: #18191996;
+            margin: 50px 0 0 0;
+            text-align: justify;
+
+        }
+            
+        .card h3:hover{
+            color: rgba(8, 65, 100, 0.724);
+            text-decoration: underline;
+        }
+
+
+
+        /* RESPONSIVE */
+        @media(max-width: 768px) {
+
+            .card {
+                width: 159px;
+            }
+
+            .product {
+                flex-direction: column;
+            }
+
+            .grid {
+                flex-wrap: wrap;
+                justify-content: space-evenly;
+                gap: 5px;
+            }
+
+            .thumbnails img {
+                width: 50px;
+            }
+
+            .main-image img {
+                width: 280px;
+
+            }
+
+            .binner img {
+                height: 15vh;
+                object-fit: contain;
+            }
+
+            .binner p {
+                margin: 0px;
+                margin-top: 50px;
+            }
+
+            .card img {
+                height: 100px;
+            }
+
+            .card p {
+                font-size: 10px;
+            }
+
+            .card button {
+                margin: 0px;
+                padding: 5px;
+                font-size: 10px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+
+
+        <div class="product">
+
+            <!-- LEFT -->
+            <div class="gallery">
+                <div class="thumbnails">
+                  <img src="https://m.media-amazon.com/images/I/61YQHV2-XfL._SX679_.jpg" onclick="changeImage(this)">
+                  <img src="https://m.media-amazon.com/images/I/61FOC6YpoEL._SX679_.jpg" onclick="changeImage(this)">
+                  <img src="https://m.media-amazon.com/images/I/61FwZVkplYL._SX679_.jpg" onclick="changeImage(this)">
+                  <img src="https://m.media-amazon.com/images/I/61bBzcKGNAL._SX679_.jpg" onclick="changeImage(this)">
+                </div>
+
+                <div class="main-image">
+                    <img id="mainImg" src="https://m.media-amazon.com/images/I/51qUiQxtQqL._SX679_.jpg">
+                </div>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="details">
+              <h2>Cosmic Byte Nexus Wireless Controller for PC | Dual Vibration, Sensitive Triggers, Fast Response | Powered by 2 AAA Batteries (Not Included) (White)</h2>
+                <div class="rating">★★★★★ (1810 Reviews)</div>
+                <div class="price">₹999.00</div>
+
+                <p>PlayStation Controller Skin High quality vinyl with air channel adhesive.</p>
+
+                <div class="size">
+                    <p>Size:</p>
+                    <span onclick="selectSize(this)">S</span>
+                    <span onclick="selectSize(this)">M</span>
+                    <span onclick="selectSize(this)">L</span>
+                </div>
+
+                <div class="quantity">
+                    <button onclick="changeQty(-1)">-</button>
+                    <input id="qty" value="1">
+                    <button onclick="changeQty(1)">+</button>
+                </div>
+
+                <button class="buy-btn">Buy Now</button>
+
+                <div class="delivery">
+                    <div>🚚 Free Delivery</div>
+                    <div>↩ Return Delivery</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RELATED -->
+        <div class="related">
+
+            <h3>Related Items:</h3>
+            <div class="grid">
+
+              <div class="card">
+                    <a href="headphone.html">
+                        <img
+                            src="https://m.media-amazon.com/images/I/711OTIzLOGL._SX679_.jpg">
+                    </a>
+                    <h3>PowerA Wired Gaming Stereo Headset for Xbox Series X|S and Windows 10/11,...</h3>
+                    <p>Up to 50% Off<span class="old">5,399</span><span class="new">₹2,499</span></p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <a href="monitor.html">
+                        <img src="https://m.media-amazon.com/images/I/71I9RinU1XL._SX679_.jpg">
+                    </a>
+                    <h3>LG 32GS60QC 80cm (32 Inch) Ultragear Curved (1000R) QHD (2560x1440) Gaming Monitor, 180Hz...</h3>
+                    <p>Up to 50% Off<span class="old">39,000</span><span class="new">₹1,9999</span></p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+                <div class="card">
+                    <a href="Mouse.html">
+                        <img src="https://m.media-amazon.com/images/I/61mpMH5TzkL._SX679_.jpg">
+                    </a>
+                    <h3>Logitech G502 Hero High Performance Wired USB Gaming Mouse, Hero 25K Sensor, 25,600 DPI...</h3>
+                    <p>Up to -35% Off<span class="old">5,495</span><span class="new">₹3,595</span></p>
+                    <button>Add to Cart</button>
+                </div>
+
+                
+                <div class="card">
+                    <a href="keyboard.html">
+                        <img
+                            src="https://5.imimg.com/data5/SELLER/Default/2021/11/JF/IT/OB/22794873/gaming-keyboards.jpg">
+                    </a>
+                    <h3>Wireless Gaming Keyboard and Mouse,Rainbow Backlit Rechargeable Keyboard Mouse with 3800mAh Battery...</h3>
+                    <p>Up to 50% Off<span class="old">5,399</span><span class="new">₹2,499</span></p>
+                    <button>Add to Cart</button>
+                </div>
+
+
+            </div>
+
+            <div class="binner">
+                <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/97894495-4904-44b1-815a-1cfe51a546a5.__CR0,0,1464,600_PT0_SX1464_V1___.jpg" alt="404">
+
+                <h3>G502 Hero is No.1 Best Selling Gaming gamepad in the World</h3>
+                <p>🎮 Wireless Freedom – Enjoy smooth and stable 2.4GHz wireless connectivity for PC with plug-and-play functionality.
+                 ⚡ Fast & Accurate Response – Responsive buttons and sensitive analog triggers for precise control in every game.
+                 🌟 Dual Vibration Motors – Feel every explosion, crash, or hit with immersive vibration feedback.
+                 🪶 Ergonomic & Lightweight – Designed for extended gaming sessions with a comfortable, non-slip grip.
+                 🔋 Battery-Powered Convenience – Runs on 2 x AAA batteries (not included), perfect for travel and portability.
+                 🔌 Plug & Play Receiver – Includes compact USB receiver for easy connection and quick setup.</p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+
+        //  this a footer
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+
+        // Change main product image
+        function changeImage(thumbnailElement) {
+            const mainImage = document.getElementById("mainImg");
+            mainImage.src = thumbnailElement.src;
+        }
+
+        // Select size option
+        function selectSize(selectedElement) {
+            const allSizes = document.querySelectorAll(".size span");
+
+            allSizes.forEach(size => {
+                size.classList.remove("active");
+            });
+
+            selectedElement.classList.add("active");
+        }
+
+        // Change quantity value
+        function changeQty(changeAmount) {
+            const qtyInput = document.getElementById("qty");
+            const currentQty = parseInt(qtyInput.value, 10);
+
+            const updatedQty = currentQty + changeAmount;
+
+            if (updatedQty >= 1) {
+                qtyInput.value = updatedQty;
+            }
+        }
+    </script>
+
+</body>
+
+</html>
